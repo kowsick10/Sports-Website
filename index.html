@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone - Your Sports Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">SportZone</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#teams">Teams</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Welcome to SportZone</h1>
+            <p>Your ultimate destination for sports updates</p>
+        </section>
+
+        <section id="scores" class="scores-section">
+            <h2>Live Scores</h2>
+            <div class="scores-container">
+                <div class="score-card">
+                    <div class="teams">Lakers vs Warriors</div>
+                    <div class="score">108 - 112</div>
+                    <div class="status">Final</div>
+                </div>
+                <div class="score-card">
+                    <div class="teams">Cowboys vs Giants</div>
+                    <div class="score">21 - 14</div>
+                    <div class="status live">Live Q3</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news-section">
+            <h2>Latest News</h2>
+            <div class="news-grid">
+                <article class="news-card">
+                    <h3>Championship Finals Set</h3>
+                    <p>The stage is set for an epic championship showdown...</p>
+                    <span class="date">2 hours ago</span>
+                </article>
+                <article class="news-card">
+                    <h3>Trade Deadline Moves</h3>
+                    <p>Major trades shake up the league as deadline approaches...</p>
+                    <span class="date">5 hours ago</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="teams" class="teams-section">
+            <h2>Teams</h2>
+            <div class="teams-grid">
+                <div class="team-card" onclick="showTeamInfo('Lakers')">
+                    <h3>Lakers</h3>
+                    <p>Record: 45-20</p>
+                </div>
+                <div class="team-card" onclick="showTeamInfo('Warriors')">
+                    <h3>Warriors</h3>
+                    <p>Record: 42-23</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 SportZone. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
